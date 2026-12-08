@@ -4,7 +4,7 @@ This notebook covers the foundational mechanics of Apache Spark using healthcare
 
 ## Key Concepts Covered
 
-* **SparkSession Setup (Windows & Local Mode):** Configuring `HADOOP_HOME`, driver host bindings, and inspecting the local Spark UI (`http://127.0.0.1:4040`)[cite: 2].
+* **SparkSession Setup (Windows & Local Mode):** Configuring `HADOOP_HOME`, driver host bindings, and inspecting the local Spark UI (`http://127.0.0.1:4040`).
 * **DataFrame Creation & Schema Inspection:** Building DataFrames from Python collections and inspecting inferred data types with `.printSchema()`[cite: 2].
 * **Data Type Casting:** Parsing string dates into native Spark `DateType` columns using `F.to_date()`[cite: 2].
 * **Lazy Evaluation & Immutability:** Demonstrating how transformations like `.filter()` build a logical plan without executing until an action (`.count()`, `.show()`) is triggered[cite: 2].
